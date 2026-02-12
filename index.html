@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Magnetische messenhouders van hoge kwaliteit - zebra, mango, palmboom, walnoot, eiken, jatoba en meer">
+    <title>Magnethouders.com - Magnetische Messenhouders</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">🧲 Magnethouders</div>
+            <nav class="nav-links">
+                <a href="#producten">Producten</a>
+                <a href="#over-ons">Over Ons</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Donker/Licht thema">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Premium Magnetische Messenhouders</h1>
+        <p>Handgemaakte messenhouders van hoge kwaliteit. Zebra, mango, palmboom, walnoot, eiken, jatoba en meer.</p>
+        <div class="hero-placeholder placeholder-hero">
+            🧲
+        </div>
+        <a href="#producten" class="view-details" style="margin-top: 1rem; display: inline-block;">Bekijk Alle Producten →</a>
+    </section>
+
+    <!-- Producten Section -->
+    <section id="producten" class="container">
+        <h2>Onze Collectie</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Alle Producten</button>
+            <button class="filter-btn" data-filter="exotic">Exotisch Hout</button>
+            <button class="filter-btn" data-filter="domestic">Inlands Hout</button>
+            <button class="filter-btn" data-filter="hardwood">Hardhout</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Producten worden via JavaScript geladen met placeholders -->
+        </div>
+    </section>
+
+    <!-- Over Ons Section -->
+    <section id="over-ons" class="container">
+        <h2>Over Magnethouders</h2>
+        <div class="about-content">
+            <div class="about-card">
+                <h3>🎨 Handgemaakt</h3>
+                <p>Elke messenhouder wordt met de hand gemaakt van zorgvuldig geselecteerd hout van de hoogste kwaliteit.</p>
+            </div>
+            <div class="about-card">
+                <h3>🌍 Duurzaam</h3>
+                <p>Wij werken alleen met ethisch verantwoord hout dat afkomstig is van gecertificeerde bossen.</p>
+            </div>
+            <div class="about-card">
+                <h3>💪 Robuust</h3>
+                <p>Onze messenhouders zijn ontworpen om jarenlang mee te gaan. De magneten zijn extra sterk.</p>
+            </div>
+            <div class="about-card">
+                <h3>📏 Op Maat</h3>
+                <p>Standaard afmetingen zijn beschikbaar, maar maatwerk is ook mogelijk. Neem contact op!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <h2>Contact</h2>
+        <div class="contact-content">
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Naam</label>
+                    <input type="text" id="name" name="name" placeholder="Uw naam" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="uw@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="product">Product Interesse</label>
+                    <select id="product" name="product">
+                        <option value="">Selecteer een product</option>
+                        <option value="zebra">Zebra Messenhouders</option>
+                        <option value="mango">Mango Messenhouders</option>
+                        <option value="palmenboom">Palmenboom Messenhouders</option>
+                        <option value="walnoot">Walnoot Messenhouders</option>
+                        <option value="amerikaans">Amerikaans Noten</option>
+                        <option value="eiken">Eiken Messenhouders</option>
+                        <option value="jatoba">Jatoba Messenhouders</option>
+                        <option value="anders">Anders</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Bericht</label>
+                    <textarea id="message" name="message" placeholder="Vertel ons over uw project of vraag" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Verstuur Bericht</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Magnethouders.com - Alle rechten voorbehouden</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">👍</a>
+                <a href="#" aria-label="Email">✉️</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalProductName">Product Naam</h2>
+                <button class="modal-close" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-images" id="modalImages">
+                    <!-- Product placeholders komen hier -->
+                </div>
+                <div class="modal-details">
+                    <h3>Product Details</h3>
+                    <p class="product-detail-item"><strong>Soort:</strong> <span id="modalProductType">-</span></p>
+                    <p class="product-detail-item"><strong>Houtsoort:</strong> <span id="modalProductWood">-</span></p>
+                    <p class="product-detail-item"><strong>Afmetingen:</strong> <span id="modalProductSize">-</span></p>
+                    <p class="product-detail-item"><strong>Prijs:</strong> <span id="modalProductPrice">-</span></p>
+                    <p class="product-detail-item"><strong>Beschrijving:</strong> <span id="modalProductDescription">-</span></p>
+                    <a href="#contact" class="view-details">Bestel Nu →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

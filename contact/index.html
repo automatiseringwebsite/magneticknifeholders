@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Magnethouders</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">🧲 Magnethouders</div>
+            <nav class="nav-links">
+                <a href="../index.html#producten">Producten</a>
+                <a href="../index.html#over-ons">Over Ons</a>
+                <a href="../index.html" class="active">Contact</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Donker/Licht thema">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="padding: 2rem 0;">
+        <h1 style="text-align: center; color: var(--accent); font-size: 2.5rem; margin-bottom: 1rem;">Neem Contact Op</h1>
+        <p style="text-align: center; color: var(--text-secondary); max-width: 600px; margin: 0 auto 3rem; font-size: 1.1rem;">
+            Heeft u vragen over onze producten? Wilt u maatwerk bestellen? Of heeft u een andere vraag? Wij staan klaar om u te helpen!
+        </p>
+
+        <!-- Contact Options -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 900px; margin: 0 auto 3rem;">
+            <div class="about-card" style="text-align: center; padding: 2rem;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">✉️</div>
+                <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">E-mail</h3>
+                <p style="color: var(--text-secondary);">info@magnethouders.com</p>
+            </div>
+            
+            <div class="about-card" style="text-align: center; padding: 2rem;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">📱</div>
+                <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">Telefoon</h3>
+                <p style="color: var(--text-secondary);">+31 6 1234 5678</p>
+            </div>
+            
+            <div class="about-card" style="text-align: center; padding: 2rem;">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">💬</div>
+                <h3 style="color: var(--text-primary); margin-bottom: 0.5rem;">WhatsApp</h3>
+                <p style="color: var(--text-secondary);">+31 6 9876 5432</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div style="max-width: 700px; margin: 0 auto;">
+            <h2 style="text-align: center; color: var(--text-primary); margin-bottom: 2rem;">Stuur ons een bericht</h2>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Naam *</label>
+                    <input type="text" id="name" name="name" placeholder="Uw volledige naam" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mailadres *</label>
+                    <input type="email" id="email" name="email" placeholder="uw@emailadres.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Telefoonnummer</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Optioneel: uw telefoonnummer">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Onderwerp *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Selecteer een onderwerp</option>
+                        <option value="bestelling">Nieuwe bestelling</option>
+                        <option value="vraag">Product vraag</option>
+                        <option value="maatwerk">Maatwerk aanvraag</option>
+                        <option value="klacht">Klacht of retour</option>
+                        <option value="anders">Anders</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Bericht *</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Typ uw bericht hier..." required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn" style="margin-top: 1rem;">Verstuur Bericht</button>
+            </form>
+        </div>
+
+        <!-- FAQ Section -->
+        <div style="max-width: 900px; margin: 4rem auto 2rem;">
+            <h2 style="text-align: center; color: var(--text-primary); margin-bottom: 2rem;">Veelgestelde Vragen</h2>
+            
+            <div class="about-content">
+                <div class="about-card">
+                    <h3 style="color: var(--accent); margin-bottom: 0.5rem;">Hoe lang duurt verzending?</h3>
+                    <p style="color: var(--text-secondary);">
+                        Voorradige producten worden binnen 1-2 werkdagen verzonden. 
+                        Maatwerk producten nemen 2-4 weken in beslag.
+                    </p>
+                </div>
+                
+                <div class="about-card">
+                    <h3 style="color: var(--accent); margin-bottom: 0.5rem;">Kan ik maatwerk bestellen?</h3>
+                    <p style="color: var(--text-secondary);">
+                        Ja! Wij leveren maatwerk voor alle producten. 
+                        Neem via het contactformulier contact op voor een offerte.
+                    </p>
+                </div>
+                
+                <div class="about-card">
+                    <h3 style="color: var(--accent); margin-bottom: 0.5rem;">Wat zijn de verzendkosten?</h3>
+                    <p style="color: var(--text-secondary);">
+                        Verzending is GRATIS voor bestellingen boven €50. 
+                        Onder €50 rekenen wij €4,95 verzendkosten.
+                    </p>
+                </div>
+                
+                <div class="about-card">
+                    <h3 style="color: var(--accent); margin-bottom: 0.5rem;">Kan ik producten retourneren?</h3>
+                    <p style="color: var(--text-secondary);">
+                        Ja, retour is mogelijk binnen 14 dagen na ontvangst, 
+                        mits het product ongebruikt is en in originele verpakking.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Openingstijden -->
+        <div class="about-card" style="max-width: 600px; margin: 0 auto; text-align: center;">
+            <h3 style="color: var(--accent); margin-bottom: 1rem;">Openingstijden</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">
+                <strong>Maandag t/m Vrijdag:</strong> 09:00 - 17:00<br>
+                <strong>Zaterdag:</strong> 10:00 - 16:00<br>
+                <strong>Zondag:</strong> Gesloten
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Magnethouders.com - Alle rechten voorbehouden</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">👍</a>
+                <a href="#" aria-label="Email">✉️</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
